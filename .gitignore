@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/*
+!output/.gitkeep
+assets/remote/third_party/*
+!assets/remote/third_party/README.md
